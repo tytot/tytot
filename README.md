@@ -3,32 +3,32 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 11/28/2026 at 12:00 AM*
-### In the children's game, what color is 'Rover'?
+*Updated 11/29/2026 at 12:00 AM*
+### Who were the Chicago Seven?
 <details>
 <summary>
-green    
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-black  
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-red   
+war protesters    
 </summary>
 
 :heavy_check_mark: *Correct!*
 </details>
 <details>
 <summary>
-blue  
+bluegrass musicians  
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+bank robbers   
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+mobsters  
 </summary>
 
 :x: *Wrong...*
