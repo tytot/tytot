@@ -3,32 +3,32 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 11/29/2026 at 12:00 AM*
-### Who were the Chicago Seven?
+*Updated 11/30/2026 at 12:00 AM*
+### What's the third letter of the Greek alphabet?
 <details>
 <summary>
-war protesters    
+delta    
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+gamma  
 </summary>
 
 :heavy_check_mark: *Correct!*
 </details>
 <details>
 <summary>
-bluegrass musicians  
+phi   
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-bank robbers   
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-mobsters  
+theta  
 </summary>
 
 :x: *Wrong...*
