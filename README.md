@@ -3,35 +3,35 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 11/30/2026 at 12:00 AM*
-### What's the third letter of the Greek alphabet?
+*Updated 12/1/2026 at 12:00 AM*
+### Which of these animals shares its name with a luxury car?
 <details>
 <summary>
-delta    
+yak    
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-gamma  
+gazelle  
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+sloth   
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+jaguar  
 </summary>
 
 :heavy_check_mark: *Correct!*
-</details>
-<details>
-<summary>
-phi   
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-theta  
-</summary>
-
-:x: *Wrong...*
 </details>
 
 <!-- ## :bar_chart: My Stats
