@@ -3,35 +3,35 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 12/1/2026 at 12:00 AM*
-### Which of these animals shares its name with a luxury car?
+*Updated 12/2/2026 at 12:00 AM*
+### During what war did Francis Scott Key write the words to 'The Star-Spangled Banner'?
 <details>
 <summary>
-yak    
+American Revolution    
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-gazelle  
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-sloth   
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-jaguar  
+War of 1812  
 </summary>
 
 :heavy_check_mark: *Correct!*
+</details>
+<details>
+<summary>
+Civil War   
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+World War I  
+</summary>
+
+:x: *Wrong...*
 </details>
 
 <!-- ## :bar_chart: My Stats
