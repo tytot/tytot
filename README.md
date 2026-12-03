@@ -3,32 +3,32 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 12/2/2026 at 12:00 AM*
-### During what war did Francis Scott Key write the words to 'The Star-Spangled Banner'?
+*Updated 12/3/2026 at 12:00 AM*
+### Which of these foods is poisonous to dogs?
 <details>
 <summary>
-American Revolution    
+peanut butter    
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-War of 1812  
+bananas  
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+chocolate   
 </summary>
 
 :heavy_check_mark: *Correct!*
 </details>
 <details>
 <summary>
-Civil War   
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-World War I  
+olives  
 </summary>
 
 :x: *Wrong...*
