@@ -3,32 +3,32 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 12/3/2026 at 12:00 AM*
-### Which of these foods is poisonous to dogs?
+*Updated 12/4/2026 at 12:00 AM*
+### How many spikes are on the Statue of Liberty's crown?
 <details>
 <summary>
-peanut butter    
+five    
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-bananas  
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-chocolate   
+seven  
 </summary>
 
 :heavy_check_mark: *Correct!*
 </details>
 <details>
 <summary>
-olives  
+nine   
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+thirteen  
 </summary>
 
 :x: *Wrong...*
