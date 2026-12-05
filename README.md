@@ -3,32 +3,32 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 12/4/2026 at 12:00 AM*
-### How many spikes are on the Statue of Liberty's crown?
+*Updated 12/5/2026 at 12:00 AM*
+### According to folklore, the 'jackalope' is an antlered version of what animal?
 <details>
 <summary>
-five    
+chicken    
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-seven  
+rabbit  
 </summary>
 
 :heavy_check_mark: *Correct!*
 </details>
 <details>
 <summary>
-nine   
+moose   
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-thirteen  
+snake  
 </summary>
 
 :x: *Wrong...*
