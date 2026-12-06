@@ -3,32 +3,32 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 12/5/2026 at 12:00 AM*
-### According to folklore, the 'jackalope' is an antlered version of what animal?
+*Updated 12/6/2026 at 12:00 AM*
+### Which of the following is not a TV cartoon duo?
 <details>
 <summary>
-chicken    
+Chip and Dale    
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-rabbit  
+Beavis and Butt-head  
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+Simon and Garfunkel   
 </summary>
 
 :heavy_check_mark: *Correct!*
 </details>
 <details>
 <summary>
-moose   
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-snake  
+Tom and Jerry  
 </summary>
 
 :x: *Wrong...*
