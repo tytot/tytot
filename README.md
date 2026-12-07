@@ -3,32 +3,32 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 12/6/2026 at 12:00 AM*
-### Which of the following is not a TV cartoon duo?
+*Updated 12/7/2026 at 12:00 AM*
+### At the equator, how fast is the earth's surface turning?
 <details>
 <summary>
-Chip and Dale    
+about 100 miles per hour    
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-Beavis and Butt-head  
+about 500 miles per hour  
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-Simon and Garfunkel   
+about 1000 miles per hour   
 </summary>
 
 :heavy_check_mark: *Correct!*
 </details>
 <details>
 <summary>
-Tom and Jerry  
+about 2000 miles per hour  
 </summary>
 
 :x: *Wrong...*
