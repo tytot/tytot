@@ -3,32 +3,32 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 12/7/2026 at 12:00 AM*
-### At the equator, how fast is the earth's surface turning?
+*Updated 12/8/2026 at 12:00 AM*
+### What is the capital of North Dakota?
 <details>
 <summary>
-about 100 miles per hour    
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-about 500 miles per hour  
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-about 1000 miles per hour   
+Bismarck    
 </summary>
 
 :heavy_check_mark: *Correct!*
 </details>
 <details>
 <summary>
-about 2000 miles per hour  
+Fargo  
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+Sioux Falls   
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+Pierre  
 </summary>
 
 :x: *Wrong...*
