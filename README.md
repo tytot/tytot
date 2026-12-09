@@ -3,35 +3,35 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 12/8/2026 at 12:00 AM*
-### What is the capital of North Dakota?
+*Updated 12/9/2026 at 12:00 AM*
+### Which of these is not a type of rock?
 <details>
 <summary>
-Bismarck    
+metamorphic    
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+sedimentary  
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+igneous   
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+deciduous  
 </summary>
 
 :heavy_check_mark: *Correct!*
-</details>
-<details>
-<summary>
-Fargo  
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-Sioux Falls   
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-Pierre  
-</summary>
-
-:x: *Wrong...*
 </details>
 
 <!-- ## :bar_chart: My Stats
