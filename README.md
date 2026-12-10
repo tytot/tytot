@@ -3,32 +3,32 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 12/9/2026 at 12:00 AM*
-### Which of these is not a type of rock?
+*Updated 12/10/2026 at 12:00 AM*
+### Which of these words is an adverb?
 <details>
 <summary>
-metamorphic    
+hurried    
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-sedimentary  
+fast  
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-igneous   
+speedy   
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-deciduous  
+quickly  
 </summary>
 
 :heavy_check_mark: *Correct!*
