@@ -3,35 +3,35 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 12/10/2026 at 12:00 AM*
-### Which of these words is an adverb?
+*Updated 12/11/2026 at 12:00 AM*
+### What is the technical term for someone who studies fish?
 <details>
 <summary>
-hurried    
+entomologist    
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-fast  
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-speedy   
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-quickly  
+ichthyologist  
 </summary>
 
 :heavy_check_mark: *Correct!*
+</details>
+<details>
+<summary>
+marinologist   
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+herpetologist  
+</summary>
+
+:x: *Wrong...*
 </details>
 
 <!-- ## :bar_chart: My Stats
