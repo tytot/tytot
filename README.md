@@ -3,32 +3,32 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 12/11/2026 at 12:00 AM*
-### What is the technical term for someone who studies fish?
+*Updated 12/12/2026 at 12:00 AM*
+### Where would you typically find a bailiff?
 <details>
 <summary>
-entomologist    
+grocery store    
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-ichthyologist  
+courtroom  
 </summary>
 
 :heavy_check_mark: *Correct!*
 </details>
 <details>
 <summary>
-marinologist   
+football stadium   
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-herpetologist  
+doctor's office  
 </summary>
 
 :x: *Wrong...*
