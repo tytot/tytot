@@ -3,32 +3,32 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 12/12/2026 at 12:00 AM*
-### Where would you typically find a bailiff?
+*Updated 12/13/2026 at 12:00 AM*
+### What part of the world was once known as Cathay?
 <details>
 <summary>
-grocery store    
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-courtroom  
+China    
 </summary>
 
 :heavy_check_mark: *Correct!*
 </details>
 <details>
 <summary>
-football stadium   
+India  
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-doctor's office  
+Iran   
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+Indonesia  
 </summary>
 
 :x: *Wrong...*
