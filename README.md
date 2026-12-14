@@ -3,35 +3,35 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 12/13/2026 at 12:00 AM*
-### What part of the world was once known as Cathay?
+*Updated 12/14/2026 at 12:00 AM*
+### Which of these pastas is spiral shaped?
 <details>
 <summary>
-China    
+fettuccine    
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+rigatoni  
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+tortellini   
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+rotini  
 </summary>
 
 :heavy_check_mark: *Correct!*
-</details>
-<details>
-<summary>
-India  
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-Iran   
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-Indonesia  
-</summary>
-
-:x: *Wrong...*
 </details>
 
 <!-- ## :bar_chart: My Stats
