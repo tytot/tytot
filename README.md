@@ -3,35 +3,35 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 12/14/2026 at 12:00 AM*
-### Which of these pastas is spiral shaped?
+*Updated 12/15/2026 at 12:00 AM*
+### What place is named in the title of the 1979 live album by rock legends Cheap Trick?
 <details>
 <summary>
-fettuccine    
+Budapest    
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-rigatoni  
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-tortellini   
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-rotini  
+Budokan  
 </summary>
 
 :heavy_check_mark: *Correct!*
+</details>
+<details>
+<summary>
+Bhutan   
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+Britain  
+</summary>
+
+:x: *Wrong...*
 </details>
 
 <!-- ## :bar_chart: My Stats
