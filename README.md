@@ -3,32 +3,32 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 12/15/2026 at 12:00 AM*
-### What place is named in the title of the 1979 live album by rock legends Cheap Trick?
+*Updated 12/16/2026 at 12:00 AM*
+### What literary work is the source of the quote 'Abandon every hope, all you who enter here'?
 <details>
 <summary>
-Budapest    
+'Paradise Lost'    
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-Budokan  
+'The Divine Comedy'  
 </summary>
 
 :heavy_check_mark: *Correct!*
 </details>
 <details>
 <summary>
-Bhutan   
+'Beowulf'   
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-Britain  
+'Twilight'  
 </summary>
 
 :x: *Wrong...*
