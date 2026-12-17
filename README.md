@@ -3,35 +3,35 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 12/16/2026 at 12:00 AM*
-### What literary work is the source of the quote 'Abandon every hope, all you who enter here'?
+*Updated 12/17/2026 at 12:00 AM*
+### Paper will burn at approximately what temperature, in Fahrenheit?
 <details>
 <summary>
-'Paradise Lost'    
+98.6 degrees    
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-'The Divine Comedy'  
+212.5 degrees  
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+398.5 degrees   
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+451 degrees  
 </summary>
 
 :heavy_check_mark: *Correct!*
-</details>
-<details>
-<summary>
-'Beowulf'   
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-'Twilight'  
-</summary>
-
-:x: *Wrong...*
 </details>
 
 <!-- ## :bar_chart: My Stats
