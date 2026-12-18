@@ -3,35 +3,35 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 12/17/2026 at 12:00 AM*
-### Paper will burn at approximately what temperature, in Fahrenheit?
+*Updated 12/18/2026 at 12:00 AM*
+### Which of these toys answers questions?
 <details>
 <summary>
-98.6 degrees    
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-212.5 degrees  
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-398.5 degrees   
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-451 degrees  
+Magic 8 Ball    
 </summary>
 
 :heavy_check_mark: *Correct!*
+</details>
+<details>
+<summary>
+Barbie  
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+Frisbee   
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+Slinky  
+</summary>
+
+:x: *Wrong...*
 </details>
 
 <!-- ## :bar_chart: My Stats
