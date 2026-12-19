@@ -3,32 +3,32 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 12/18/2026 at 12:00 AM*
-### Which of these toys answers questions?
+*Updated 12/19/2026 at 12:00 AM*
+### For what purpose would you use an awl?
 <details>
 <summary>
-Magic 8 Ball    
+to shoot ducks    
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+to polish floors  
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+to make holes   
 </summary>
 
 :heavy_check_mark: *Correct!*
 </details>
 <details>
 <summary>
-Barbie  
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-Frisbee   
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-Slinky  
+to weigh fruit  
 </summary>
 
 :x: *Wrong...*
