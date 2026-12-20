@@ -3,32 +3,32 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 12/19/2026 at 12:00 AM*
-### For what purpose would you use an awl?
+*Updated 12/20/2026 at 12:00 AM*
+### Which of these movies does not star Jim Carrey?
 <details>
 <summary>
-to shoot ducks    
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-to polish floors  
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-to make holes   
+'Patch Adams'    
 </summary>
 
 :heavy_check_mark: *Correct!*
 </details>
 <details>
 <summary>
-to weigh fruit  
+'The Truman Show'  
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+'Dumb and Dumber'   
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+'The Mask'  
 </summary>
 
 :x: *Wrong...*
