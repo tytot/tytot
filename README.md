@@ -3,35 +3,35 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 12/21/2026 at 12:00 AM*
-### To make an international telephone call from within the US, what are the first numbers you should dial?
+*Updated 12/22/2026 at 12:00 AM*
+### What automobile company makes the Sonata?
 <details>
 <summary>
-011    
+Toyota    
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+Honda  
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+Subaru   
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+Hyundai  
 </summary>
 
 :heavy_check_mark: *Correct!*
-</details>
-<details>
-<summary>
-101  
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-888   
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-911  
-</summary>
-
-:x: *Wrong...*
 </details>
 
 <!-- ## :bar_chart: My Stats
