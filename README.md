@@ -3,32 +3,32 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 12/22/2026 at 12:00 AM*
-### What automobile company makes the Sonata?
+*Updated 12/23/2026 at 12:00 AM*
+### During which war did US troops fight the Battle of New Orleans?
 <details>
 <summary>
-Toyota    
+American Revolution    
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-Honda  
+Civil War  
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-Subaru   
+Mexican War   
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-Hyundai  
+War of 1812  
 </summary>
 
 :heavy_check_mark: *Correct!*
