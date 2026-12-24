@@ -3,35 +3,35 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 12/23/2026 at 12:00 AM*
-### During which war did US troops fight the Battle of New Orleans?
+*Updated 12/24/2026 at 12:00 AM*
+### What kind of worker uses a 'paddy wagon'?
 <details>
 <summary>
-American Revolution    
+limo driver    
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-Civil War  
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-Mexican War   
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-War of 1812  
+police officer  
 </summary>
 
 :heavy_check_mark: *Correct!*
+</details>
+<details>
+<summary>
+rice farmer   
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+paramedic  
+</summary>
+
+:x: *Wrong...*
 </details>
 
 <!-- ## :bar_chart: My Stats
