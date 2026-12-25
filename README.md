@@ -3,32 +3,32 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 12/24/2026 at 12:00 AM*
-### What kind of worker uses a 'paddy wagon'?
+*Updated 12/25/2026 at 12:00 AM*
+### Where was the chicken first domesticated?
 <details>
 <summary>
-limo driver    
+France    
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-police officer  
+India  
 </summary>
 
 :heavy_check_mark: *Correct!*
 </details>
 <details>
 <summary>
-rice farmer   
+Peru   
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-paramedic  
+Zaire  
 </summary>
 
 :x: *Wrong...*
