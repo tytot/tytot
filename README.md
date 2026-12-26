@@ -3,35 +3,35 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 12/25/2026 at 12:00 AM*
-### Where was the chicken first domesticated?
+*Updated 12/26/2026 at 12:00 AM*
+### Which of these sounds is commonly associated with owls?
 <details>
 <summary>
-France    
+chirp    
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-India  
+bark  
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+growl   
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+hoot  
 </summary>
 
 :heavy_check_mark: *Correct!*
-</details>
-<details>
-<summary>
-Peru   
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-Zaire  
-</summary>
-
-:x: *Wrong...*
 </details>
 
 <!-- ## :bar_chart: My Stats
