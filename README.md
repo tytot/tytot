@@ -3,35 +3,35 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 12/26/2026 at 12:00 AM*
-### Which of these sounds is commonly associated with owls?
+*Updated 12/27/2026 at 12:00 AM*
+### Who led the 1831 slave insurrection in Southampton, Virginia?
 <details>
 <summary>
-chirp    
+John Brown    
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-bark  
+Dred Scott  
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-growl   
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-hoot  
+Nat Turner   
 </summary>
 
 :heavy_check_mark: *Correct!*
+</details>
+<details>
+<summary>
+Harriet Tubman  
+</summary>
+
+:x: *Wrong...*
 </details>
 
 <!-- ## :bar_chart: My Stats
