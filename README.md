@@ -3,32 +3,32 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 12/27/2026 at 12:00 AM*
-### Who led the 1831 slave insurrection in Southampton, Virginia?
+*Updated 12/28/2026 at 12:00 AM*
+### Who originally proposed the idea of daylight-saving time?
 <details>
 <summary>
-John Brown    
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-Dred Scott  
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-Nat Turner   
+Benjamin Franklin    
 </summary>
 
 :heavy_check_mark: *Correct!*
 </details>
 <details>
 <summary>
-Harriet Tubman  
+Henry David Thoreau  
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+Galileo   
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+Albert Einstein  
 </summary>
 
 :x: *Wrong...*
