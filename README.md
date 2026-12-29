@@ -3,35 +3,35 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 12/28/2026 at 12:00 AM*
-### Who originally proposed the idea of daylight-saving time?
+*Updated 12/29/2026 at 12:00 AM*
+### Into what body of water does the Rhone River flow?
 <details>
 <summary>
-Benjamin Franklin    
+Atlantic Ocean    
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+Caspian Sea  
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+North Sea   
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+Mediterranean Sea  
 </summary>
 
 :heavy_check_mark: *Correct!*
-</details>
-<details>
-<summary>
-Henry David Thoreau  
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-Galileo   
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-Albert Einstein  
-</summary>
-
-:x: *Wrong...*
 </details>
 
 <!-- ## :bar_chart: My Stats
