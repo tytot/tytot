@@ -3,35 +3,35 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 12/29/2026 at 12:00 AM*
-### Into what body of water does the Rhone River flow?
+*Updated 12/30/2026 at 12:00 AM*
+### Which of the following is about the Watergate scandal?
 <details>
 <summary>
-Atlantic Ocean    
+'All the King's Men'    
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-Caspian Sea  
+'All the Pretty Horses'  
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-North Sea   
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-Mediterranean Sea  
+'All the President's Men'   
 </summary>
 
 :heavy_check_mark: *Correct!*
+</details>
+<details>
+<summary>
+'All the Right Moves'  
+</summary>
+
+:x: *Wrong...*
 </details>
 
 <!-- ## :bar_chart: My Stats
