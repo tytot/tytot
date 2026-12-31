@@ -3,32 +3,32 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 12/30/2026 at 12:00 AM*
-### Which of the following is about the Watergate scandal?
+*Updated 12/31/2026 at 12:00 AM*
+### Which of these is a commonly-known investment account?
 <details>
 <summary>
-'All the King's Men'    
+CNN    
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-'All the Pretty Horses'  
+EMC  
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-'All the President's Men'   
+IRA   
 </summary>
 
 :heavy_check_mark: *Correct!*
 </details>
 <details>
 <summary>
-'All the Right Moves'  
+IRS  
 </summary>
 
 :x: *Wrong...*
