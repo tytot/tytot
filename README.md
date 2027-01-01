@@ -3,35 +3,35 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 12/31/2026 at 12:00 AM*
-### Which of these is a commonly-known investment account?
+*Updated 1/1/2027 at 12:00 AM*
+### What mathematical term is used to describe the average of a series of numbers?
 <details>
 <summary>
-CNN    
+median    
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-EMC  
+mode  
 </summary>
 
 :x: *Wrong...*
 </details>
 <details>
 <summary>
-IRA   
+majority   
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+mean  
 </summary>
 
 :heavy_check_mark: *Correct!*
-</details>
-<details>
-<summary>
-IRS  
-</summary>
-
-:x: *Wrong...*
 </details>
 
 <!-- ## :bar_chart: My Stats
