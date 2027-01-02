@@ -3,35 +3,35 @@
 </div>
 
 ## :mortar_board: Daily Trivia!
-*Updated 1/1/2027 at 12:00 AM*
-### What mathematical term is used to describe the average of a series of numbers?
+*Updated 1/2/2027 at 12:00 AM*
+### What term is used to describe a group of geese?
 <details>
 <summary>
-median    
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-mode  
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-majority   
-</summary>
-
-:x: *Wrong...*
-</details>
-<details>
-<summary>
-mean  
+gaggle    
 </summary>
 
 :heavy_check_mark: *Correct!*
+</details>
+<details>
+<summary>
+gang  
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+gander   
+</summary>
+
+:x: *Wrong...*
+</details>
+<details>
+<summary>
+grist  
+</summary>
+
+:x: *Wrong...*
 </details>
 
 <!-- ## :bar_chart: My Stats
